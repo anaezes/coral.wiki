@@ -1,7 +1,7 @@
 Estas camadas aplicadas ao Globo são obtidas através de Web Map Services(WMS), um protocolo que fornece imagens de mapas georreferenciados através de pedidos HTTP. 
 
 #### Meteorológicas
-Os dados meteorológicos incluídos no sistema são a ondulação, as correntes, a salinidade e atemperatura da água.  O serviço WMS é fornecido pela Copernicus e foram utilizados dois produtos distintos. O produto **global-analysis-forecast-wav-001-027** fornece valores instantâneos de 3 em 3 horas e o produto **global-analysis-forecast-phy-001-024** que fornece dados de superfíciemédios horários, sendo que a actualização varia de acordo com o dataset escolhido.
+Os dados meteorológicos incluídos no sistema são a ondulação, as correntes, a salinidade e atemperatura da água.  O serviço WMS é fornecido pela Copernicus e foram utilizados dois produtos distintos. O produto [global-analysis-forecast-wav-001-027](https://resources.marine.copernicus.eu/?option=com_csw&view=details&product_id=GLOBAL_ANALYSIS_FORECAST_WAV_001_027) fornece valores instantâneos de 3 em 3 horas e o produto [global-analysis-forecast-phy-001-024](https://resources.marine.copernicus.eu/?option=com_csw&view=details&product_id=GLOBAL_ANALYSIS_FORECAST_PHY_001_024) que fornece dados de superfície médios horários, sendo que a actualização varia de acordo com o dataset escolhido.
 
 * **Ondulação**: obtida a partir do produto global-analysis-forecast-wav-001-027.  Os pedidos do dataset da ondulação são realizados de acordo com o tempo atual e atualizados de trêsem três horas.
 * **Correntes**: obtida a partir do produto global-analysis-forecast-phy-001-024.  O dataset é referente a 0.49 metros de profundidade e é atualizada de hora a hora.
