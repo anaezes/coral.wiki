@@ -1,4 +1,4 @@
-### Vistas
+
 ### Vista do globo
 A  **vista  do  globo**  é  a  vista  por  defeito  da  aplicação  que  é  no  fundo  uma  réplica  digital  da superfície da Terra com imagens de alta resolução e dados do terreno.  É adicionada ao sistema a partir do Viewer ao qual é atribuído um container que o React é responsável por renderizar.  O Viewer desta vista guarda todo o conteúdo inerente, e.g. entidades, primitivas, tempo. Esta vista permite às aplicações associar de forma eficiente um objecto a uma localização, que pode variar ao longo do tempo. No caso da aplicação Coral esta vista permite identificar a localização dos AUVs disponíveis, assim como, as localizações das embarcações em tempo real ou em modo previsão quando a opção AIS está ativa. Permite também a visualização de camadas de dados de ambiente georeferenciadas quando estas são ativadas pelo utilizador na opção Environment do menu.
 
