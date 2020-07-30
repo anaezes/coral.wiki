@@ -10,4 +10,5 @@ Os dados de batimetria do PNLN foram obtidos através do serviço de download da
 Em cada ciclo de renderização são verificados os ladrilhos a serem colocados e aqueles a ser retirados tendo como referência o ladrilho onde se encontra o AUV. Depois de calculado o vetor de translação com o processo anteriormente referido e o vetor de escalamento tendo em conta o exagero do terreno é então calculada a matriz final a aplicar ao 3DTile.
 
 ![bat2](https://user-images.githubusercontent.com/17862764/88907647-c6a2dc00-d250-11ea-822f-e67d57f94637.png)
+
 ![bat1](https://user-images.githubusercontent.com/17862764/88907649-c73b7280-d250-11ea-827f-6b424b62d913.png)
