@@ -14,6 +14,10 @@ Os dados meteorológicos incluídos no sistema são a ondulação, as correntes,
 * **[Salinidade](https://github.com/anaezes/coral/blob/master/src/app/components/EnvironmentComponent.tsx#L119)**: obtida a partir do produto global-analysis-forecast-phy-001-024.  O dataset é referente a 0.49 metros de profundidade e apenas é fornecido valores instantâneos a cada 6 horas. Assim, na aplicação é pedido apenas o valor diário.
 * **[Temperatura da água](https://github.com/anaezes/coral/blob/master/src/app/components/EnvironmentComponent.tsx#L166)**:obtida a partir do produto global-analysis-forecast-phy-001-024. O dataset é referente a 0.49 metros de profundidade e é atualizada de hora a hora.
 
+
+![waterTemp](https://user-images.githubusercontent.com/17862764/88921393-5c953180-d266-11ea-892e-182c62aa5bfa.png)
+
+
 A aplicação destas camadas no globo é realizado pelo [WebMapServiceImageryProvider](https://cesium.com/docs/cesiumjs-ref-doc/WebMapServiceImageryProvider.html). Este recurso do CesiumJS fornece as imagens lado a lado hospedadas pelo servidor WMS. O url e o dataset dependem de qual camada a aplicar, assim como o time, que tem de corresponder a uma data e hora com uma atualização válida. Por último, no campo *colorscalerange* é indicado o intervalo de cores desejado para os dados.  Nas camadas adicionados à aplicação foram utilizados intervalos de cores padrão da Copernicus, o fornecedor do serviço. Que fornece ainda as legendas correspondentes.
 
 #### Outras
@@ -25,3 +29,6 @@ As camadas de [batimetria](https://portal.emodnet-bathymetry.eu/services/), de [
 
 #### Modelos de Naufráfios
 São mostrados quando o sistema se encontra na vista subaquática e permite visualizar modelos de naufrágios em 3D na sua posição conhecida. No decorrer da dissertação houve dificuldades no acesso aos modelos reais de naufrágios e, por isso, para representar estes dados nosistema foram escolhidos alguns modelos simbólicos em alguns casos, ou apenas a sinalização dolocal. Foi criado um ficheiro para indexar a informação de todos os modelos 3D disponíveis, contendo o assetId do Cesium ion, se existir, a latitude, a longitude e a profundidade.  A localização de cada um foi obtida através do serviço WMS fornecido pela EMODnet. O processo de carregamento segue a mesma metodologia que os ladrilhos da batimetria de forma a não serem [carregados](https://github.com/anaezes/coral/blob/ba340edd3950ad459bad37e0b8f74c419c6d47fd/src/app/components/EnvironmentComponent.tsx#L44) todos em simultâneo e cada modelo só é carregado se estiver próximo do AUV. Caso não exista um modelo 3D associado é indicado apenas o nome e a localização do náufrago.
+
+
+![wrecks3d](https://user-images.githubusercontent.com/17862764/88921342-438c8080-d266-11ea-9c8f-abd2f91aa8bd.png)
