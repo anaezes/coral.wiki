@@ -8,6 +8,5 @@ Para além dos inputs através do menu da aplicação existem os inputs através
 
 * [AUV](https://github.com/anaezes/coral/wiki/AUV)
 * [Batimetria](https://github.com/anaezes/coral/wiki/Batimetria)
-* [Camadas de Ambiente](https://github.com/anaezes/coral/wiki/Camadas-de-Ambiente)
+* [Ambiente](https://github.com/anaezes/coral/wiki/Camadas-de-Ambiente)
 * [Tráfego de embarcações - Dados AIS](https://github.com/anaezes/coral/wiki/Tr%C3%A1fego-de-embarca%C3%A7%C3%B5es:-Dados-AIS)
-* [Modelos de Naufrágios](https://github.com/anaezes/coral/wiki/Modelos-de-Naufr%C3%A1gios)
