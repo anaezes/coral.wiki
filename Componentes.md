@@ -8,5 +8,5 @@ Para além dos inputs através do menu da aplicação existem os inputs através
 
 * [AUV](https://github.com/anaezes/coral/wiki/AUV)
 * [Batimetria](https://github.com/anaezes/coral/wiki/Batimetria)
-* [Ambiente](https://github.com/anaezes/coral/wiki/Camadas-de-Ambiente)
+* [Ambiente](https://github.com/anaezes/coral/wiki/Ambiente)
 * [AIS](https://github.com/anaezes/coral/wiki/Dados-AIS)
