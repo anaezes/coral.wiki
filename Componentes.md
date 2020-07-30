@@ -3,6 +3,9 @@ O sistema lida e mostra diversos tipos de dados e por isso foi natural a sua div
 
 Para além dos inputs através do menu da aplicação existem os inputs através do controlo da animação e da timeline do próprio Cesium.  Alguns dos componentes, caso estejam ativos, são afetados por  eventuais inputs neste  controlador  ou pelo decorrer  da animação e,  por isso,  têm de ser atualizados em conformidade.   Assim,  sempre que um dos componentes é ativado pelo utilizador no menu principal são programadas funções para atualizar o componente em questão. Estas funções são chamadas através do método setInterval() do próprio JavaScript em intervalos especificados. 
 
+![cycle](https://user-images.githubusercontent.com/17862764/88906198-0e286880-d24f-11ea-8dab-20cb60ee517a.png)
+*ciclo principal*
+
 * [AUV](https://github.com/anaezes/coral/wiki/AUV)
 * [Batimetria](https://github.com/anaezes/coral/wiki/Batimetria)
 * [Camadas de Ambiente](https://github.com/anaezes/coral/wiki/Camadas-de-Ambiente)
